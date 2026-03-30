@@ -124,8 +124,11 @@ a {
     margin-top: 16px;
 }
 
-.icon {
-    font-size: 18px;
+.social-icon-img {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    object-fit: contain;
 }
 
 .handle {
