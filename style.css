@@ -26,6 +26,24 @@ body {
     justify-content: center;
     padding: 80px 24px;
     -webkit-font-smoothing: antialiased;
+    opacity: 0;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .container {
@@ -35,6 +53,8 @@ body {
 
 header {
     margin-bottom: 40px;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease 0.2s forwards;
 }
 
 .logo {
@@ -61,6 +81,8 @@ header {
 
 .content {
     margin-bottom: 24px;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease 0.4s forwards;
 }
 
 .content p {
@@ -99,6 +121,8 @@ a {
 
 .socials {
     margin-bottom: 12px;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease 0.6s forwards;
 }
 
 .social-item {
@@ -202,6 +226,8 @@ a {
     align-items: center;
     margin-top: -40px;
     padding-bottom: 60px;
+    opacity: 0;
+    animation: fadeInUp 1s ease 0.8s forwards;
 }
 
 .polaroid-fan {
