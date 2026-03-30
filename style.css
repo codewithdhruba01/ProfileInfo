@@ -143,13 +143,13 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 40px;
+    margin-top: -40px;
     padding-bottom: 60px;
 }
 
 .polaroid-fan {
     position: relative;
-    height: 350px;
+    height: 280px;
     width: 100%;
     max-width: 800px;
     display: flex;
