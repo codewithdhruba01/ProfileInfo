@@ -128,9 +128,13 @@ a {
 }
 
 .socials {
-    margin-bottom: 12px;
+    margin-bottom: 50px;
+    /* Increased bottom spacing */
     opacity: 0;
     animation: fadeInUp 0.8s ease 0.6s forwards;
+    position: relative;
+    z-index: 999;
+    /* Nuclear z-index fix */
 }
 
 .social-item {
@@ -177,6 +181,7 @@ a {
     color: #666;
     font-weight: 500;
     display: inline-flex;
+    /* same thing */
     align-items: center;
     gap: 2px;
 }
@@ -216,11 +221,12 @@ a {
 }
 
 .link-bold {
-    font-weight: 600;
+    color: #666;
+    font-weight: 500;
+    display: inline-flex;
     text-decoration: underline;
     text-underline-offset: 4px;
     text-decoration-thickness: 1px;
-    color: #666;
     transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
@@ -233,9 +239,12 @@ a {
     font-size: 13px;
     color: #999;
     display: inline-block;
-    margin-top: 8px;
+    margin-top: 12px;
     position: relative;
-    z-index: 10;
+    z-index: 1000;
+    /* Highest z-index */
+    pointer-events: auto !important;
+    cursor: pointer !important;
     transition: color 0.2s ease, opacity 0.2s ease;
 }
 
@@ -371,16 +380,90 @@ a {
     --hover-x: 240px;
 }
 
+.quotes-section {
+    position: relative;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+    opacity: 0;
+    animation: fadeInUp 1s ease 1.2s forwards;
+    padding: 0 60px;
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    min-height: 120px;
+    /* Stabilizes the footer during text changes */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.quotes-section.fading {
+    opacity: 0 !important;
+    transition: opacity 0.4s ease-in;
+}
+
+.quotes-section::before,
+.quotes-section::after {
+    font-family: Georgia, serif;
+    font-size: 120px;
+    color: rgba(0, 0, 0, 0.04);
+    /* Subtle transparent black for a premium look */
+    position: absolute;
+    line-height: 1;
+    z-index: -1;
+    user-select: none;
+}
+
+.quotes-section::before {
+    content: '“';
+    top: -40px;
+    left: 0;
+}
+
+.quotes-section::after {
+    content: '”';
+    bottom: -60px;
+    right: 0;
+}
+
+.quote-text {
+    font-size: 16px;
+    font-style: italic;
+    color: #444;
+    line-height: 1.4;
+    margin-bottom: 8px;
+    font-family: var(--font-main);
+}
+
+.quote-author {
+    font-size: 13px;
+    color: #888;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
 .inspiration,
 .copyright {
     font-size: 13px;
     color: #888;
     text-align: center;
-    margin-top: 12px;
 }
 
 .copyright {
     margin-top: 24px;
+}
+
+.copyright a {
+    color: #777;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.copyright a:hover {
+    color: var(--text-color);
+}
+
+.inspiration {
+    margin-top: 6px;
 }
 
 .inspiration a {
