@@ -88,6 +88,15 @@ a {
     font-style: italic;
 }
 
+.fade-hover {
+    color: #6d6c6c;
+}
+
+.fade-hover:hover {
+    color: #434343;
+    transition: color 0.2s ease;
+}
+
 .socials {
     margin-bottom: 24px;
 }
