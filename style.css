@@ -90,8 +90,12 @@ a {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
     font-size: 15px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Added subtle divider */
+    padding-bottom: 20px;
+    width: fit-content;
+    min-width: 100px;
 }
 
 .icon {
@@ -108,6 +112,18 @@ a {
 
 .silver {
     color: #888;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.silver:hover {
+    color: var(--text-color);
+}
+
+.silver svg {
+    width: 12px;
+    height: 12px;
 }
 
 .contact {
@@ -120,7 +136,9 @@ a {
 
 .link-bold {
     font-weight: 600;
-    border-bottom: 1px solid var(--link-underline);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
 }
 
 .link-bold:hover {
@@ -149,13 +167,13 @@ a {
 
 .polaroid-fan {
     position: relative;
-    height: 280px;
+    height: 350px;
     width: 100%;
     max-width: 800px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 }
 
 .polaroid {
@@ -171,13 +189,13 @@ a {
     border: 1px solid rgba(0, 0, 0, 0.03);
 }
 
-.polaroid:nth-child(1) { transform: translateX(-240px) rotate(-15deg); z-index: 1; }
-.polaroid:nth-child(2) { transform: translateX(-160px) rotate(-8deg); z-index: 2; }
-.polaroid:nth-child(3) { transform: translateX(-80px) rotate(-4deg); z-index: 3; }
-.polaroid:nth-child(4) { transform: translateX(0px) rotate(0deg); z-index: 4; }
-.polaroid:nth-child(5) { transform: translateX(80px) rotate(4deg); z-index: 3; }
-.polaroid:nth-child(6) { transform: translateX(160px) rotate(8deg); z-index: 2; }
-.polaroid:nth-child(7) { transform: translateX(240px) rotate(15deg); z-index: 1; }
+.polaroid:nth-child(1) { transform: translateX(-240px) translateY(20px) rotate(-15deg); z-index: 1; }
+.polaroid:nth-child(2) { transform: translateX(-160px) translateY(10px) rotate(-10deg); z-index: 2; }
+.polaroid:nth-child(3) { transform: translateX(-80px) translateY(5px) rotate(-5deg); z-index: 3; }
+.polaroid:nth-child(4) { transform: translateX(0px) translateY(0px) rotate(0deg); z-index: 4; }
+.polaroid:nth-child(5) { transform: translateX(80px) translateY(5px) rotate(5deg); z-index: 3; }
+.polaroid:nth-child(6) { transform: translateX(160px) translateY(10px) rotate(10deg); z-index: 2; }
+.polaroid:nth-child(7) { transform: translateX(240px) translateY(20px) rotate(15deg); z-index: 1; }
 
 .polaroid img {
     width: 100%;
@@ -201,8 +219,9 @@ a {
 }
 
 .polaroid:hover {
-    transform: translateX(var(--hover-x, 0)) rotate(0deg) scale(1.1);
+    transform: translateX(var(--hover-x, 0)) translateY(-20px) rotate(0deg) scale(1.15);
     z-index: 100;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
 }
 
 /* Hover position overrides to keep the same X position as in fan */
