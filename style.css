@@ -60,7 +60,7 @@ header {
 }
 
 .content {
-    margin-bottom: 48px;
+    margin-bottom: 24px;
 }
 
 .content p {
@@ -98,20 +98,30 @@ a {
 }
 
 .socials {
-    margin-bottom: 24px;
+    margin-bottom: 12px;
 }
 
 .social-item {
     display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+
+.item-content {
+    display: flex;
     align-items: center;
     gap: 8px;
-    margin-bottom: 24px;
-    font-size: 15px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-    /* Added subtle divider */
-    padding-bottom: 20px;
-    width: fit-content;
-    min-width: 100px;
+}
+
+.social-item::after {
+    content: '';
+    display: block;
+    width: 60px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    margin-top: 16px;
 }
 
 .icon {
